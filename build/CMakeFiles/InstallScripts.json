@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/pranjalbharti/alexnet_int8_lowmem/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

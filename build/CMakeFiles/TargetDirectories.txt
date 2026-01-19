@@ -1,0 +1,10 @@
+/Users/pranjalbharti/alexnet_int8_lowmem/build/CMakeFiles/aln.dir
+/Users/pranjalbharti/alexnet_int8_lowmem/build/CMakeFiles/alexnet_run.dir
+/Users/pranjalbharti/alexnet_int8_lowmem/build/CMakeFiles/alexnet_trace.dir
+/Users/pranjalbharti/alexnet_int8_lowmem/build/CMakeFiles/alexnet_bench.dir
+/Users/pranjalbharti/alexnet_int8_lowmem/build/CMakeFiles/test_planner.dir
+/Users/pranjalbharti/alexnet_int8_lowmem/build/CMakeFiles/test_conv_int8.dir
+/Users/pranjalbharti/alexnet_int8_lowmem/build/CMakeFiles/test_alexnet_top1.dir
+/Users/pranjalbharti/alexnet_int8_lowmem/build/CMakeFiles/test.dir
+/Users/pranjalbharti/alexnet_int8_lowmem/build/CMakeFiles/edit_cache.dir
+/Users/pranjalbharti/alexnet_int8_lowmem/build/CMakeFiles/rebuild_cache.dir

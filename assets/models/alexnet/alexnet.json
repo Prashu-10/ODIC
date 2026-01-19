@@ -1,0 +1,434 @@
+{
+  "format": "aln_graph_v1",
+  "tensors": [
+    {
+      "name": "input",
+      "shape": [
+        1,
+        3,
+        224,
+        224
+      ],
+      "dtype": "i8",
+      "q_scale": 0.02,
+      "q_zero": 0,
+      "is_weight": false,
+      "is_constant": false
+    },
+    {
+      "name": "conv1_w",
+      "shape": [
+        96,
+        3,
+        11,
+        11
+      ],
+      "dtype": "i8",
+      "q_scale": 0.01,
+      "q_zero": 0,
+      "is_weight": true,
+      "is_constant": false
+    },
+    {
+      "name": "conv1_b",
+      "shape": [
+        96
+      ],
+      "dtype": "i32",
+      "q_scale": 1.0,
+      "q_zero": 0,
+      "is_weight": true,
+      "is_constant": false
+    },
+    {
+      "name": "conv2_w",
+      "shape": [
+        256,
+        96,
+        5,
+        5
+      ],
+      "dtype": "i8",
+      "q_scale": 0.01,
+      "q_zero": 0,
+      "is_weight": true,
+      "is_constant": false
+    },
+    {
+      "name": "conv2_b",
+      "shape": [
+        256
+      ],
+      "dtype": "i32",
+      "q_scale": 1.0,
+      "q_zero": 0,
+      "is_weight": true,
+      "is_constant": false
+    },
+    {
+      "name": "conv3_w",
+      "shape": [
+        384,
+        256,
+        3,
+        3
+      ],
+      "dtype": "i8",
+      "q_scale": 0.01,
+      "q_zero": 0,
+      "is_weight": true,
+      "is_constant": false
+    },
+    {
+      "name": "conv3_b",
+      "shape": [
+        384
+      ],
+      "dtype": "i32",
+      "q_scale": 1.0,
+      "q_zero": 0,
+      "is_weight": true,
+      "is_constant": false
+    },
+    {
+      "name": "conv4_w",
+      "shape": [
+        384,
+        384,
+        3,
+        3
+      ],
+      "dtype": "i8",
+      "q_scale": 0.01,
+      "q_zero": 0,
+      "is_weight": true,
+      "is_constant": false
+    },
+    {
+      "name": "conv4_b",
+      "shape": [
+        384
+      ],
+      "dtype": "i32",
+      "q_scale": 1.0,
+      "q_zero": 0,
+      "is_weight": true,
+      "is_constant": false
+    },
+    {
+      "name": "conv5_w",
+      "shape": [
+        256,
+        384,
+        3,
+        3
+      ],
+      "dtype": "i8",
+      "q_scale": 0.01,
+      "q_zero": 0,
+      "is_weight": true,
+      "is_constant": false
+    },
+    {
+      "name": "conv5_b",
+      "shape": [
+        256
+      ],
+      "dtype": "i32",
+      "q_scale": 1.0,
+      "q_zero": 0,
+      "is_weight": true,
+      "is_constant": false
+    },
+    {
+      "name": "conv1_out",
+      "shape": [
+        1,
+        96,
+        55,
+        55
+      ],
+      "dtype": "i8",
+      "q_scale": 0.03,
+      "q_zero": 0,
+      "is_weight": false,
+      "is_constant": false
+    },
+    {
+      "name": "pool1_out",
+      "shape": [
+        1,
+        96,
+        27,
+        27
+      ],
+      "dtype": "i8",
+      "q_scale": 0.03,
+      "q_zero": 0,
+      "is_weight": false,
+      "is_constant": false
+    },
+    {
+      "name": "conv2_out",
+      "shape": [
+        1,
+        256,
+        27,
+        27
+      ],
+      "dtype": "i8",
+      "q_scale": 0.04,
+      "q_zero": 0,
+      "is_weight": false,
+      "is_constant": false
+    },
+    {
+      "name": "pool2_out",
+      "shape": [
+        1,
+        256,
+        13,
+        13
+      ],
+      "dtype": "i8",
+      "q_scale": 0.04,
+      "q_zero": 0,
+      "is_weight": false,
+      "is_constant": false
+    },
+    {
+      "name": "conv3_out",
+      "shape": [
+        1,
+        384,
+        13,
+        13
+      ],
+      "dtype": "i8",
+      "q_scale": 0.05,
+      "q_zero": 0,
+      "is_weight": false,
+      "is_constant": false
+    },
+    {
+      "name": "conv4_out",
+      "shape": [
+        1,
+        384,
+        13,
+        13
+      ],
+      "dtype": "i8",
+      "q_scale": 0.05,
+      "q_zero": 0,
+      "is_weight": false,
+      "is_constant": false
+    },
+    {
+      "name": "conv5_out",
+      "shape": [
+        1,
+        256,
+        13,
+        13
+      ],
+      "dtype": "i8",
+      "q_scale": 0.05,
+      "q_zero": 0,
+      "is_weight": false,
+      "is_constant": false
+    },
+    {
+      "name": "pool5_out",
+      "shape": [
+        1,
+        256,
+        6,
+        6
+      ],
+      "dtype": "i8",
+      "q_scale": 0.05,
+      "q_zero": 0,
+      "is_weight": false,
+      "is_constant": false
+    }
+  ],
+  "ops": [
+    {
+      "type": "Conv2D",
+      "inputs": [
+        0,
+        1,
+        2
+      ],
+      "outputs": [
+        11
+      ],
+      "stride_h": 4,
+      "stride_w": 4,
+      "pad_t": 2,
+      "pad_l": 2,
+      "pad_b": 2,
+      "pad_r": 2,
+      "dilation_h": 1,
+      "dilation_w": 1,
+      "groups": 1,
+      "out_scale": 0.03,
+      "out_zero": 0,
+      "fuse_relu": true
+    },
+    {
+      "type": "MaxPool2D",
+      "inputs": [
+        11
+      ],
+      "outputs": [
+        12
+      ],
+      "kernel_h": 3,
+      "kernel_w": 3,
+      "stride_h": 2,
+      "stride_w": 2,
+      "pad_t": 0,
+      "pad_l": 0,
+      "pad_b": 0,
+      "pad_r": 0
+    },
+    {
+      "type": "Conv2D",
+      "inputs": [
+        12,
+        3,
+        4
+      ],
+      "outputs": [
+        13
+      ],
+      "stride_h": 1,
+      "stride_w": 1,
+      "pad_t": 2,
+      "pad_l": 2,
+      "pad_b": 2,
+      "pad_r": 2,
+      "dilation_h": 1,
+      "dilation_w": 1,
+      "groups": 1,
+      "out_scale": 0.04,
+      "out_zero": 0,
+      "fuse_relu": true
+    },
+    {
+      "type": "MaxPool2D",
+      "inputs": [
+        13
+      ],
+      "outputs": [
+        14
+      ],
+      "kernel_h": 3,
+      "kernel_w": 3,
+      "stride_h": 2,
+      "stride_w": 2,
+      "pad_t": 0,
+      "pad_l": 0,
+      "pad_b": 0,
+      "pad_r": 0
+    },
+    {
+      "type": "Conv2D",
+      "inputs": [
+        14,
+        5,
+        6
+      ],
+      "outputs": [
+        15
+      ],
+      "stride_h": 1,
+      "stride_w": 1,
+      "pad_t": 1,
+      "pad_l": 1,
+      "pad_b": 1,
+      "pad_r": 1,
+      "dilation_h": 1,
+      "dilation_w": 1,
+      "groups": 1,
+      "out_scale": 0.05,
+      "out_zero": 0,
+      "fuse_relu": true
+    },
+    {
+      "type": "Conv2D",
+      "inputs": [
+        15,
+        7,
+        8
+      ],
+      "outputs": [
+        16
+      ],
+      "stride_h": 1,
+      "stride_w": 1,
+      "pad_t": 1,
+      "pad_l": 1,
+      "pad_b": 1,
+      "pad_r": 1,
+      "dilation_h": 1,
+      "dilation_w": 1,
+      "groups": 1,
+      "out_scale": 0.05,
+      "out_zero": 0,
+      "fuse_relu": true
+    },
+    {
+      "type": "Conv2D",
+      "inputs": [
+        16,
+        9,
+        10
+      ],
+      "outputs": [
+        17
+      ],
+      "stride_h": 1,
+      "stride_w": 1,
+      "pad_t": 1,
+      "pad_l": 1,
+      "pad_b": 1,
+      "pad_r": 1,
+      "dilation_h": 1,
+      "dilation_w": 1,
+      "groups": 1,
+      "out_scale": 0.05,
+      "out_zero": 0,
+      "fuse_relu": true
+    },
+    {
+      "type": "MaxPool2D",
+      "inputs": [
+        17
+      ],
+      "outputs": [
+        18
+      ],
+      "kernel_h": 3,
+      "kernel_w": 3,
+      "stride_h": 2,
+      "stride_w": 2,
+      "pad_t": 0,
+      "pad_l": 0,
+      "pad_b": 0,
+      "pad_r": 0
+    }
+  ],
+  "exec_order": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ]
+}
